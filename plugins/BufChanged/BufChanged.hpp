@@ -19,6 +19,8 @@ private:
     void next(int nSamples);
 
     // Member variables
+    SndBufUpdates* bufupdates;
+    int prevWrites;
 };
 
 } // namespace BufChanged

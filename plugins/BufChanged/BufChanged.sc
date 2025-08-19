@@ -1,7 +1,6 @@
 BufChanged : UGen {
-	*ar { |input, gain|
-		/* TODO */
-		^this.multiNew('audio', input, gain);
+	*kr { |bufnum|
+		^this.multiNew('control', bufnum);
 	}
 	checkInputs {
 		/* TODO */
