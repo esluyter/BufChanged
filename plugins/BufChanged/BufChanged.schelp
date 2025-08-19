@@ -1,0 +1,26 @@
+class:: BufChanged
+summary:: AGives a trigger when the buffer changes
+related:: TODO
+categories:: UGens>TODO
+
+description::
+
+AGives a trigger when the buffer changes
+
+
+classmethods::
+
+method::ar, kr
+
+argument::TODO
+
+argument::TODO
+
+
+examples::
+
+code::
+
+{ BufChanged.ar(/* TODO */) }.play
+
+::
